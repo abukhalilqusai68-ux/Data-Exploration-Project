@@ -1,3 +1,4 @@
+[README (3).md](https://github.com/user-attachments/files/36738522/README.3.md)
 <div align="center">
 
 # 🌍 Global Health Analytics
@@ -42,31 +43,31 @@ The report contains five pages, each focused on a different analytical area.
 
 ### 1. Population Overview
 
-![Population Overview](github_assets/dashboard/01-population-overview.png)
+![Population Overview](assets/dashboard/01-population-overview.png)
 
 Explores female population trends, life expectancy, birth and death rates, fertility, and country comparisons.
 
 ### 2. Healthcare Resources
 
-![Healthcare Resources](github_assets/dashboard/02-healthcare-resources.png)
+![Healthcare Resources](assets/dashboard/02-healthcare-resources.png)
 
 Compares health expenditure, physicians, nurses and midwives, and hospital-bed availability.
 
 ### 3. Health Outcomes
 
-![Health Outcomes](github_assets/dashboard/03-health-outcomes.png)
+![Health Outcomes](assets/dashboard/03-health-outcomes.png)
 
 Explores infant and child mortality, DPT immunization, tuberculosis incidence, and geographic patterns.
 
 ### 4. Nutrition & Risk
 
-![Nutrition and Risk](github_assets/dashboard/04-nutrition-and-risk.png)
+![Nutrition and Risk](assets/dashboard/04-nutrition-and-risk.png)
 
 Compares undernourishment, anemia, and overweight prevalence across countries and over time.
 
 ### 5. Country Profile
 
-![Country Profile](github_assets/dashboard/05-country-profile.png)
+![Country Profile](assets/dashboard/05-country-profile.png)
 
 A drill-through page that presents selected-country indicators and historical trends.
 
